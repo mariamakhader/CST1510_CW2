@@ -11,3 +11,4 @@ __MACOSX/
 .env
 DATA/users.txt
 DATA/users.txt.txt
+.streamlit/secrets.toml
